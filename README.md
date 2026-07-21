@@ -31,7 +31,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+live sever:https://sajitha-porfolio-22d318.netlify.app/
 
 ## Scripts
 
